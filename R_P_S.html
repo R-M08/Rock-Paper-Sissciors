@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="R-P-S.css">
+</head>
+
+<body>
+    <h1>Welcome to Rock Paper Scissors!</h1>
+
+    <!--Choice Selection-->
+    <div class="Choice_continer">
+        <button onclick="Playgame('rock')">Rock</button>
+        <button onclick="Playgame('paper')">Paper</button>
+        <button onclick="Playgame('scissors')">Scissors</button>
+    </div>
+
+    <!--Displays the Players and Computer choices-->
+    <div>
+        <label id="Player_Display">Player: </label>
+        <label id="Computer_Display">Comptuer: </label>
+    </div>
+
+    <div><label id="ResultDisplay"></label></div>
+
+    <div class="PlayerScore_Display">Player Score:
+        <label id="PlayerScore">0</label>
+    </div>
+    <div class="ComputerScore_Display">Computer Score:
+        <label id="ComputerScore">0</label>
+    </div>
+    
+    <script src="R_P_S.js"></script>
+</body>
+
+</html>
